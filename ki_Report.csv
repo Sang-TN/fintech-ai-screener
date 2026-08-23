@@ -1,0 +1,5 @@
+Ticker,Name,Kurs,MA20,RSI,Signal,KI-Risiko,KI-Begruendung
+SAP,SAP,185.64,170.08,84.7,SELL,HIGH,"Der extrem hohe RSI-Wert von über 80 signalisiert eine starke Überkaufsituation, was in Kombination mit dem Verkaufsignal auf ein hohes Risiko für eine baldige Kurskorrektur hindeutet."
+DBK,Deutsche Bank,32.29,32.39,56.2,HOLD,LOW,Die Nähe des aktuellen Kurses zum MA20 sowie ein neutraler RSI-Wert von 56.2 deuten auf eine stabile Marktsituation ohne unmittelbare Volatilität hin.
+AAPL,Apple,311.3,315.37,52.8,HOLD,LOW,Der neutrale RSI-Wert sowie das algorithmische HOLD-Signal deuten auf eine stabile Marktphase mit geringer Volatilität hin.
+NVDA,NVIDIA,216.85,212.78,67.4,SELL,MEDIUM,Der hohe RSI-Wert nahe der 70er-Marke sowie das algorithmische Verkaufsignal deuten auf eine potenzielle kurzfristige Korrektur oder Überhitzung hin.

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>FinTech KI Dashboard</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f4f7f6; margin: 40px; color: #333; }
+        .container { max-width: 1100px; margin: 0 auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        h1 { color: #2c3e50; margin-top: 0; border-bottom: 2px solid #eaeaea; padding-bottom: 15px; }
+        p { color: #7f8c8d; font-size: 14px; }
+        
+        .fintech-table { width: 100%; border-collapse: collapse; margin: 25px 0 50px 0; font-size: 15px; }
+        .fintech-table th { background-color: #2c3e50; color: white; padding: 14px; }
+        .fintech-table td { padding: 14px; border-bottom: 1px solid #edf2f7; }
+        
+        .badge { padding: 6px 12px; border-radius: 20px; font-weight: bold; font-size: 12px; display: inline-block; }
+        .buy { background-color: #c6f6d5; color: #22543d; }
+        .sell { background-color: #fed7d7; color: #742a2a; }
+        .hold { background-color: #edf2f7; color: #4a5568; }
+        
+        /* NEU: Styling für die Bild-Karten */
+        .chart-card { background: #fafafa; border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px; margin-bottom: 30px; text-align: center; }
+        .chart-card h2 { text-align: left; color: #2d3748; font-size: 18px; margin-top: 0; }
+        .chart-card img { max-width: 100%; height: auto; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>FinTech AI-Screener Dashboard</h1>
+        <p>Letztes Update: 22.08.2026 16:28:25 Uhr | Lokale KI: gemma4:12b</p>
+        
+        <table border="1" class="dataframe fintech-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Ticker</th>
+      <th>Name</th>
+      <th>Kurs</th>
+      <th>MA20</th>
+      <th>RSI</th>
+      <th>Signal</th>
+      <th>KI-Risiko</th>
+      <th>KI-Begruendung</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SAP</td>
+      <td>SAP</td>
+      <td>185.64</td>
+      <td>170.08</td>
+      <td>84.7</td>
+      <td><span class='badge sell'>SELL</span></td>
+      <td><span class='badge sell'>HIGH</span></td>
+      <td>Der extrem hohe RSI-Wert von über 80 signalisiert eine starke Überkaufsituation, was in Kombination mit dem Verkaufsignal auf ein hohes Risiko für eine baldige Kurskorrektur hindeutet.</td>
+    </tr>
+    <tr>
+      <td>DBK</td>
+      <td>Deutsche Bank</td>
+      <td>32.29</td>
+      <td>32.39</td>
+      <td>56.2</td>
+      <td><span class='badge hold'>HOLD</span></td>
+      <td><span class='badge buy'>LOW</span></td>
+      <td>Die Nähe des aktuellen Kurses zum MA20 sowie ein neutraler RSI-Wert von 56.2 deuten auf eine stabile Marktsituation ohne unmittelbare Volatilität hin.</td>
+    </tr>
+    <tr>
+      <td>AAPL</td>
+      <td>Apple</td>
+      <td>311.30</td>
+      <td>315.37</td>
+      <td>52.8</td>
+      <td><span class='badge hold'>HOLD</span></td>
+      <td><span class='badge buy'>LOW</span></td>
+      <td>Der neutrale RSI-Wert sowie das algorithmische HOLD-Signal deuten auf eine stabile Marktphase mit geringer Volatilität hin.</td>
+    </tr>
+    <tr>
+      <td>NVDA</td>
+      <td>NVIDIA</td>
+      <td>216.85</td>
+      <td>212.78</td>
+      <td>67.4</td>
+      <td><span class='badge sell'>SELL</span></td>
+      <td><span class='badge hold'>MEDIUM</span></td>
+      <td>Der hohe RSI-Wert nahe der 70er-Marke sowie das algorithmische Verkaufsignal deuten auf eine potenzielle kurzfristige Korrektur oder Überhitzung hin.</td>
+    </tr>
+  </tbody>
+</table>
+        
+        <hr style="border: 0; border-top: 2px solid #eaeaea; margin: 40px 0;">
+        <h1>Historische Chartanalysen</h1>
+        
+        
+        <div class="chart-card">
+            <h2>SAP (SAP)</h2>
+            <img src="SAP_analyse.png" alt="Analyse SAP">
+        </div>
+        
+        <div class="chart-card">
+            <h2>Deutsche Bank (DBK)</h2>
+            <img src="DBK_analyse.png" alt="Analyse Deutsche Bank">
+        </div>
+        
+        <div class="chart-card">
+            <h2>Apple (AAPL)</h2>
+            <img src="AAPL_analyse.png" alt="Analyse Apple">
+        </div>
+        
+        <div class="chart-card">
+            <h2>NVIDIA (NVDA)</h2>
+            <img src="NVDA_analyse.png" alt="Analyse NVIDIA">
+        </div>
+        
+        
+    </div>
+</body>
+</html>
